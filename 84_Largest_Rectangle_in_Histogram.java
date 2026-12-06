@@ -1,29 +1,24 @@
 class Solution {
     public int largestRectangleArea(int[] heights) {
-        int max = 0;
 
-        for(int i = 0; i<heights.length; i++){
+        int [] indices = new int [heights.length];
+        int i = 0, top = -1, area = 0, max =  0, left, right, height;
+
+        while(i <= heights.length){
+            height = i == heights.length ? -1 : heights[i];
             
-            int left, right;
-
-            for(left = i-1; left >= 0; left--)
-                if(heights[left] < heights[i])
-                    break;
+            if(top == -1 || height > heights[indices[top]])
+                indices[++top] = i++;
             
-            left++;
+            else{
+                left = top == 0 ? -1 : indices[top - 1];
+                right = i;
 
-            for(right = i+1; right < heights.length; right++)
-                if(heights[right] < heights[i])
-                    break;
-            
-            right--;
+                area = (right - left - 1) * heights[indices[top--]];
 
-            int a = (right - left + 1) * heights[i];
-
-            if(max < a)
-                max = a;
+                max = max < area ? area : max;
+            }
         }
-
         return max;
     }
 }
