@@ -1,25 +1,16 @@
 class Solution {
     public int minAddToMakeValid(String s) {
-        char[] stack = new char[s.length()];
-        int top = -1, i = 0;
+        int a = 0, b = 0, i = 0;
 
         while(i < s.length()){
             if(s.charAt(i++) == '(')
-                stack[++top] = '(';
+                a++;
             
-            else{
-                if(top > -1){
-                    if(stack[top] == '(')
-                        top--;
-                    
-                    else
-                        stack[++top] = ')';
-                }
-                else
-                    stack[++top] = ')';
-            }
+            else if(a > 0)
+                a--;
+            else
+                b++;
         }
-        return top+1;
-        
+        return a+b;
     }
 }
