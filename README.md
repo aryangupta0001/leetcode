@@ -45,6 +45,7 @@ the problem tracker **sorted in increasing order of question number**.
 | 78 | <a href="https://leetcode.com/problems/subsets" target="_blank">Subsets</a> | Medium | [View](./78_Subsets.java) |
 | 81 | <a href="https://leetcode.com/problems/search-in-rotated-sorted-array-ii" target="_blank">Search in Rotated Sorted Array II</a> | Medium | [View](./81_Search_in_Rotated_Sorted_Array_II.java) |
 | 83 | <a href="https://leetcode.com/problems/remove-duplicates-from-sorted-list/" target="_blank">Remove Duplicates from Sorted List</a> | Easy | [View](./83_Remove_Duplicates_from_Sorted_List.java) |
+| 84 | <a href="https://leetcode.com/problems/largest-rectangle-in-histogram/" target="_blank">Largest Rectangle in Histogram</a> | Easy | [View](./84_Largest_Rectangle_in_Histogram.java) |
 | 90 | <a href="https://leetcode.com/problems/subsets-ii/" target="_blank">Subsets II</a> | Medium | [View](./90_Subsets_II.java) |
 | 114 | <a href="https://leetcode.com/problems/flatten-binary-tree-to-linked-list/" target="_blank">Flatten Binary Tree to Linked List</a> | Medium | [View](./114_Flatten_Binary_Tree_to_Linked_List.java) |
 | 142 | <a href="https://leetcode.com/problems/linked-list-cycle-ii/" target="_blank">Linked List Cycle II</a> | Medium | [View](./142_Linked_List_Cycle_II.java) |
